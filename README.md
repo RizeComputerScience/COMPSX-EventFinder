@@ -1,7 +1,23 @@
 # EventFinder - Starter Code
 
-## Setup Instructions
+This is the starter application for **Assignment 8: EventFinder**.
 
+## Current Problems
+
+This app is **broken on mobile devices**. Try these things to see the problems:
+
+1. Resize your browser window to 375px wide (phone size)
+2. Open it on your actual phone
+3. Use Chrome DevTools responsive mode
+
+You'll see:
+- The header navigation doesn't fit
+- The sidebar and events grid don't stack properly
+- Text is too large on mobile
+- The event cards look stretched
+- Everything requires horizontal scrolling
+
+## Setup Instructions
 
 1. Fork and clone down the repository to your own machine. Don't forgot to install dependencies
 ```bash
